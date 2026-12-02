@@ -1,7 +1,7 @@
 {
  "id": "esam",
  "name": "Engineering Sciences & Applied Mathematics",
- "generated": "2026-10-26",
+ "generated": "2026-12-02",
  "catalogYear": "2026-2027",
  "quarters": [
   "Fall 2026",
@@ -545,7 +545,9 @@
    "desc": "Solving partial differential equations using high performance computing platforms. Basic C programming. Distributed computing using MPI. GPU programming using CUDA. Adaptation of algorithms for solving PDE's to different architectures.",
    "text": "",
    "reviewed": false,
-   "offered": {},
+   "offered": {
+    "Spring 2027": "MW 12:30-1:50 · Chopp"
+   },
    "url": "https://catalogs.northwestern.edu/search/?P=ES_APPM%20344-0"
   },
   {
@@ -569,7 +571,7 @@
    "text": "Prerequisites: GEN_ENG 205-4 , GEN_ENG 206-4 , ES_APPM 245-0 , or MATH240-0.",
    "reviewed": false,
    "offered": {
-    "Spring 2027": "TTh 12:30-1:50 · Mangan"
+    "Spring 2027": "TTh 12:30-1:50 · Kath"
    },
    "url": "https://catalogs.northwestern.edu/search/?P=ES_APPM%20345-0"
   },
@@ -997,7 +999,7 @@
    "recommended": [],
    "notes": [],
    "desc": "Collecting, summarizing and displaying data. An introduction to probability theory and its applications. Conditional probabilities and expected values. Random variables and distributions. Drawing conclusions and making decisions using data: confidence intervals, hypotheses testing, comparison tests, regression, and correlation.",
-   "text": "Prerequisites: GEN_ENG 150 or GEN_ENG 151, MATH 220-2 . You may not enroll in both GEN_ENG 231-0 and GEN_ENG 241-0 during initial registration. This restriction will be removed after the initial registration period if capacity allows.",
+   "text": "Prerequisites: GEN_ENG 150-0 , GEN_ENG 151-0 , or COMP_SCI 151-0; MATH 220-2 or equivalent. You may not enroll in both GEN_ENG 231-0 and GEN_ENG 241-0 during initial registration. This restriction will be removed after the initial registration period if capacity allows.",
    "reviewed": false,
    "offered": {},
    "url": "https://catalogs.northwestern.edu/search/?P=GEN_ENG%20231-0",
@@ -1005,18 +1007,7 @@
     "GEN_ENG 150-0",
     "GEN_ENG 151-0",
     "MATH 220-2"
-   ],
-   "autoPrereq": {
-    "and": [
-     {
-      "or": [
-       "GEN_ENG 150-0",
-       "GEN_ENG 151-0"
-      ]
-     },
-     "MATH 220-2"
-    ]
-   }
+   ]
   },
   {
    "id": "GEN_ENG 241-0",
@@ -1030,28 +1021,17 @@
    "recommended": [],
    "notes": [],
    "desc": "Solving linear systems of equations and LU factorization. Matrix/vector operations and algebra. Vector spaces and bases. Eigenvalues and eigenvectors, Orthogonality, solution of least squares, and QR factorization. Singular values, singular value decomposition. Applications in science and engineering.",
-   "text": "Prerequisites: GEN_ENG 150 or 151, MATH 220-2 . You may not enroll in both GEN_ENG 231-0 and GEN_ENG 241-0 during initial registration. This restriction will be removed after the initial registration period if capacity allows.",
+   "text": "Prerequisites: GEN_ENG 150-0 , GEN_ENG 151-0 , or COMP_SCI 150-0 ; MATH 220-2 or equivalent. You may not enroll in both GEN_ENG 231-0 and GEN_ENG 241-0 during initial registration. This restriction will be removed after the initial registration period if capacity allows.",
    "reviewed": false,
    "offered": {
-    "Winter 2027": "TBD · Mangan"
+    "Winter 2027": "MTWThF 2:00-2:50 · Mangan"
    },
    "url": "https://catalogs.northwestern.edu/search/?P=GEN_ENG%20241-0",
    "links": [
     "GEN_ENG 150-0",
     "GEN_ENG 151-0",
     "MATH 220-2"
-   ],
-   "autoPrereq": {
-    "and": [
-     {
-      "or": [
-       "GEN_ENG 150-0",
-       "GEN_ENG 151-0"
-      ]
-     },
-     "MATH 220-2"
-    ]
-   }
+   ]
   },
   {
    "id": "GEN_ENG 251-0",
@@ -1123,12 +1103,16 @@
    "recommended": [],
    "notes": [],
    "desc": "A second course in statistics that goes deeper into estimation theory and nonparametric statistics, and introduces Bayesian inference, experiment design and ANOVA.",
-   "text": "Prerequisite: IEMS 302-0 or equivalent.",
+   "text": "Prerequisites: COMP_SCI 150-0 , GEN_ENG 150-0 , or GEN_ENG 151-0 ; IEMS 302-0 ; GEN_ENG 205-1 , GEN_ENG 206-1 , MATH 240-0 or GEN_ENG 241-0 .",
    "reviewed": false,
    "offered": {},
    "url": "https://catalogs.northwestern.edu/search/?P=IEMS%20303-0",
    "links": [
-    "IEMS 302-0"
+    "GEN_ENG 150-0",
+    "GEN_ENG 151-0",
+    "GEN_ENG 241-0",
+    "IEMS 302-0",
+    "MATH 240-0"
    ]
   },
   {
@@ -1143,15 +1127,13 @@
    "recommended": [],
    "notes": [],
    "desc": "Survey of operations research techniques. Linear programming, decision theory, stochastic processes, game theory. May not be taken for credit with or after IEMS 313-0.",
-   "text": "Prerequisites: GEN_ENG 205-1 , GEN_ENG 206-1 or MATH 240-0 or GEN_ENG 150-0 or GEN_ENG 151-0 ; GEN_ENG 241-0 .",
+   "text": "Prerequisites: IEMS 201-0 , IEMS 302-0 , or GEN_ENG 231-0 .",
    "reviewed": false,
    "offered": {},
    "url": "https://catalogs.northwestern.edu/search/?P=IEMS%20310-0",
    "links": [
-    "GEN_ENG 150-0",
-    "GEN_ENG 151-0",
-    "GEN_ENG 241-0",
-    "MATH 240-0"
+    "GEN_ENG 231-0",
+    "IEMS 302-0"
    ]
   },
   {
@@ -1166,7 +1148,7 @@
    "recommended": [],
    "notes": [],
    "desc": "Formulation and solution of applicable optimization models, including linear, integer, nonlinear, and network problems. Efficient algorithmic methods and use of computer modeling languages and systems. Homework, exams, and project.",
-   "text": "Prerequisites: COMP_SCI 110-0 , COMP_SCI 111-0 , or COMP_SCI 150-0 ; GEN_ENG 205-1 , GEN_ENG 206-1 , GEN_ENG 150-0 or GEN_ENG 151-0 ; GEN_ENG 241-0 ; MATH 228-1 ; sophomore standing .",
+   "text": "Prerequisites: COMP_SCI 110-0 , COMP_SCI 111-0 , COMP_SCI 150-0 , GEN_ENG 150-0 , or GEN_ENG 151-0 , GEN_ENG 205-1 , GEN_ENG 206-1 , MATH 240-0 or GEN_ENG 241-0 ; MATH 228-1 .",
    "reviewed": false,
    "offered": {},
    "url": "https://catalogs.northwestern.edu/search/?P=IEMS%20313-0",
@@ -1174,7 +1156,8 @@
     "GEN_ENG 150-0",
     "GEN_ENG 151-0",
     "GEN_ENG 241-0",
-    "MATH 228-1"
+    "MATH 228-1",
+    "MATH 240-0"
    ]
   },
   {

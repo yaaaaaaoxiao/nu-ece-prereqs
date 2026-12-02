@@ -1,7 +1,7 @@
 {
  "id": "me",
  "name": "Mechanical Engineering",
- "generated": "2026-10-26",
+ "generated": "2026-12-02",
  "catalogYear": "2026-2027",
  "quarters": [
   "Fall 2026",
@@ -375,7 +375,11 @@
    "desc": "Python is arguably now the world's foremost programming language. It is the go-to coding language for data scientists, machine learning researchers, design engineers, and anyone who needs to grab and process the vast amounts of data online, from networked sensors, or smart devices. Recently Python has become practical for coding in embedded systems, as well. Embedded microcontrollers are relevant for our annual robot design competition, NU engineering teams (Solar car, Baja), internships, and experimental apparatuses. Our approach to coding emphasizes algorithm creation, debugging, methodical creation and partitioning in a modern notebook framework, as well as hardware-level access for microcontroller applications. The course is taught in an active learning format.",
    "text": "Prerequisite: GEN_ENG 205-1 , GEN_ENG 206-1 , GEN_ENG 150-0 or GEN_ENG 151-0 .",
    "reviewed": false,
-   "offered": {},
+   "offered": {
+    "Fall 2026": "Read Here",
+    "Winter 2027": "Read Here",
+    "Spring 2027": "Read Here"
+   },
    "url": "https://catalogs.northwestern.edu/search/?P=MECH_ENG%20224-0"
   },
   {
@@ -1408,50 +1412,14 @@
    "recommended": [],
    "notes": [],
    "desc": "Study of algorithms that improve through experience. Topics typically include Bayesian learning, decision trees, genetic algorithms, neural networks, Markov models, and reinforcement learning. Assignments include programming projects and written work.",
-   "text": "Prerequisites: COMP_SCI 214; GEN_ENG 150-0 or GEN_ENG 151-0 ; GEN_ENG 205-1 , GEN_ENG 206-1 , GEN_ENG 241-0 , or MATH 240-0 ; GEN_ENG 231-0 , IEMS 201-0 , IEMS 303-0 , ELEC_ENG 302-0 , STAT 210-0 , MATH 310-1 (or COMP_SCI grad standing).",
+   "text": "Prerequisites: (MS CS or PhDs CS or PhD CS+LS or PhD TSB) OR ((COMP_SCI 208 or COMP_SCI 214) and ( MATH 240-0 or GEN_ENG 205-1 or GEN_ENG 206-1 ) and (BMD_ENG 220-0 or GEN_ENG 231-0 or COMP_SCI 262-0 or IEMS 201-0 or IEMS 303-0 or ELEC_ENG 302-0 or STAT 210-0 or MATH 310-1 )).",
    "reviewed": false,
    "offered": {},
    "url": "https://catalogs.northwestern.edu/search/?P=COMP_SCI%20349-0",
    "links": [
-    "GEN_ENG 150-0",
-    "GEN_ENG 151-0",
     "GEN_ENG 205-1",
     "GEN_ENG 206-1"
-   ],
-   "autoPrereq": {
-    "and": [
-     {
-      "or": [
-       "COMP_SCI 208-0",
-       "COMP_SCI 214-0"
-      ]
-     },
-     {
-      "or": [
-       "GEN_ENG 150-0",
-       "GEN_ENG 151-0"
-      ]
-     },
-     {
-      "or": [
-       "GEN_ENG 205-1",
-       "GEN_ENG 206-1",
-       "GEN_ENG 241-0",
-       "MATH 240-0"
-      ]
-     },
-     {
-      "or": [
-       "GEN_ENG 231-0",
-       "IEMS 201-0",
-       "IEMS 303-0",
-       "ELEC_ENG 302-0",
-       "STAT 210-0",
-       "MATH 310-1"
-      ]
-     }
-    ]
-   }
+   ]
   },
   {
    "id": "DSGN 106-1",
@@ -1709,28 +1677,15 @@
    "recommended": [],
    "notes": [],
    "desc": "Introduction to vector methods in engineering analysis. Statics of particles and rigid bodies and matrix analysis of trusses and frames. Engineering design problems.",
-   "text": "Prerequisites: Gen_Eng 150, Gen_Eng 151 or Comp_Sci 150 (Programming), Math 220-1 or equivalent.",
+   "text": "Prerequisites: GEN_ENG 150-0 , GEN_ENG 151-0 , or COMP_SCI 151-0 (Programming), MATH 220-1 or equivalent.",
    "reviewed": false,
    "offered": {},
    "url": "https://catalogs.northwestern.edu/search/?P=GEN_ENG%20211-0",
    "links": [
-    "COMP_SCI 150-0",
     "GEN_ENG 150-0",
     "GEN_ENG 151-0",
     "MATH 220-1"
-   ],
-   "autoPrereq": {
-    "and": [
-     {
-      "or": [
-       "GEN_ENG 150-0",
-       "GEN_ENG 151-0",
-       "COMP_SCI 150-0"
-      ]
-     },
-     "MATH 220-1"
-    ]
-   }
+   ]
   },
   {
    "id": "GEN_ENG 212-0",
@@ -1744,7 +1699,7 @@
    "recommended": [],
    "notes": [],
    "desc": "A calculus-based physics course which emphasizes dynamic analysis techniques relevant to solving engineering problems in the mechanical domain. This course introduces Newtonian mechanics, descriptions of relative motion in Cartesian and polar coordinate systems, energy conservation methods, mechanical power, momentum, impulse, and numerical and analytical methods for describing oscillatory systems.",
-   "text": "Prerequisites: Math 220-2 or equivalent, GEN_ENG 211, GEN_ENG 241 or equivalent (May be taken concurrently).",
+   "text": "Prerequisites: MATH 220-2 or equivalent, GEN_ENG 211, GEN_ENG 241 or equivalent (May be taken concurrently).",
    "reviewed": false,
    "offered": {
     "Fall 2026": "MTWF 10:00 - 10:50 J. Keys; MTWF 1:00 - 1:50 J. Keys",
@@ -1754,13 +1709,7 @@
    "links": [
     "GEN_ENG 211-0",
     "MATH 220-2"
-   ],
-   "autoPrereq": {
-    "and": [
-     "MATH 220-2",
-     "GEN_ENG 211-0"
-    ]
-   }
+   ]
   },
   {
    "id": "GEN_ENG 251-0",

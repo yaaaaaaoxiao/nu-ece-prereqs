@@ -1,7 +1,7 @@
 {
  "id": "ece",
  "name": "Electrical & Computer Engineering",
- "generated": "2026-10-26",
+ "generated": "2026-12-02",
  "catalogYear": "2026-2027",
  "quarters": [
   "Fall 2026",
@@ -2461,7 +2461,7 @@
    "text": "Prerequisite: COMP_SCI 111-0 or GEN_ENG 205-1 ; COMP_ENG 203-0 recommended.",
    "reviewed": true,
    "offered": {
-    "Winter 2027": "MTWF 2:00-2:50 · Joseph"
+    "Winter 2027": "MTuWF 2:00-2:50 · Joseph"
    },
    "url": "https://catalogs.northwestern.edu/search/?P=COMP_ENG%20205-0"
   },
@@ -2547,7 +2547,9 @@
    "desc": "This course is partly an introduction to the fundamentals of blockchains and decentralized applications and partly a springboard toward deeper understanding and further exploration. The course explains how blockchains work; teaches the underlying fundamentals of distributed consensus; provides hands-on experience through computer assignments; and also touches upon economic and policy issues.",
    "text": "Prerequisites: COMP_SCI 212-0 or ELEC_ENG 302-0 or equivalent or graduate standing and basic programming skills.",
    "reviewed": true,
-   "offered": {},
+   "offered": {
+    "Winter 2027": "TuTh 11:00 am - 12:20 am · Guo"
+   },
    "url": "https://catalogs.northwestern.edu/search/?P=COMP_ENG%20334-0"
   },
   {
@@ -2708,7 +2710,9 @@
    "desc": "Introduction to parallel computing for scientists and engineers. Shared-memory parallel architectures and programming, distributed memory, message-passing data-parallel architectures, and programming.",
    "text": "Prerequisite: (CS 213 or (CE 205 & 211)) or MS CS/CE or PhDs CS/CE or permission of Instructor.",
    "reviewed": true,
-   "offered": {},
+   "offered": {
+    "Winter 2027": "TuTh 5:00-6:20 · Joseph Hummell"
+   },
    "url": "https://catalogs.northwestern.edu/search/?P=COMP_ENG%20358-0"
   },
   {
@@ -2759,7 +2763,9 @@
    "desc": "Quarter-long team project designing a processor for a complete instruction set. Involves ISA design, design of components, data-path, and control for a pipelined processor to implement the ISA. Use of industrial-strength design tools and VHDL as the design specification language. Designs are evaluated using benchmark programs for correctness and performance.",
    "text": "Prerequisite: COMP_ENG 361-0 .",
    "reviewed": true,
-   "offered": {},
+   "offered": {
+    "Winter 2027": "MWF 12:30-1:50 · Zaretsky"
+   },
    "url": "https://catalogs.northwestern.edu/search/?P=COMP_ENG%20362-0"
   },
   {
@@ -2844,7 +2850,7 @@
    "text": "Prerequisites: ( COMP_SCI 213-0 and ( COMP_SCI 211-0 or COMP_SCI 230-0)) or permission of instructor.",
    "reviewed": true,
    "offered": {
-    "Winter 2027": "TuTh 2:00 – 3:20 · Hardavellas"
+    "Spring 2027": "TuTh 2:00 – 3:20 · Hardavellas"
    },
    "url": "https://catalogs.northwestern.edu/search/?P=COMP_ENG%20368-0"
   },
@@ -2890,7 +2896,7 @@
    "text": "Prerequisite: COMP_ENG 303-0 and COMP_ENG 355-0 .",
    "reviewed": true,
    "offered": {
-    "Winter 2027": "MW 10-11:20 · Zaretsky"
+    "Winter 2027": "MW 11:00-12:20 · Zaretsky"
    },
    "url": "https://catalogs.northwestern.edu/search/?P=COMP_ENG%20387-0"
   },
@@ -3433,7 +3439,9 @@
    "desc": "This course is partly an introduction to the fundamentals of blockchains and decentralized applications and partly a springboard toward deeper understanding and further exploration. The course explains how blockchains work; teaches the underlying fundamentals of distributed consensus; provides hands-on experience through computer assignments; and also touches upon economic and policy issues.",
    "text": "Prerequisites: COMP_SCI 212-0 or ELEC_ENG 302-0 or equivalent or graduate standing and basic programming skills.",
    "reviewed": true,
-   "offered": {},
+   "offered": {
+    "Winter 2027": "TuTh 11:00 am - 12:20 am · Guo"
+   },
    "url": "https://catalogs.northwestern.edu/search/?P=ELEC_ENG%20334-0"
   },
   {
@@ -3821,7 +3829,7 @@
    "text": "",
    "reviewed": false,
    "offered": {
-    "Winter 2027": "MW 10-11:20 · Zaretsky"
+    "Winter 2027": "MW 11:00-12:20 · Zaretsky"
    },
    "url": "https://catalogs.northwestern.edu/search/?P=ELEC_ENG%20387-0"
   },
@@ -4369,7 +4377,7 @@
    "recommended": [],
    "notes": [],
    "desc": "Principles of design, specification, and testing of software with an emphasis on writing production-quality code using modern tooling. Reading, reasoning about, and critiquing software. Systematic debugging. Recursion and inductively-defined data types.",
-   "text": "Prerequisites: GEN_ENG 150-0 or GEN_ENG 151-0 or COMP_SCI 150 or COMP_SCI 1CA. Students cannot concurrently be enrolled in COMP_SCI 208_0 or COMP_SCI 211_0.",
+   "text": "Prerequisites: GEN_ENG 150-0 or GEN_ENG 151-0 or COMP_SCI 150. Students cannot concurrently be enrolled in COMP_SCI 208_0 or COMP_SCI 211_0.",
    "reviewed": false,
    "offered": {},
    "url": "https://catalogs.northwestern.edu/search/?P=COMP_SCI%20180-0",
@@ -4497,8 +4505,7 @@
    "reviewed": false,
    "offered": {
     "Fall 2026": "TuTh 9:30-10:50 · Dinda",
-    "Winter 2027": "2-3:20 TuTh (2 sections) · Ghena",
-    "Spring 2027": "2-3:20 TuTh · Hardavellas"
+    "Winter 2027": "2-3:20 TuTh (2 sections) · Ghena"
    },
    "url": "https://catalogs.northwestern.edu/search/?P=COMP_SCI%20213-0",
    "links": [
@@ -5517,7 +5524,7 @@
    "recommended": [],
    "notes": [],
    "desc": "Study of algorithms that improve through experience. Topics typically include Bayesian learning, decision trees, genetic algorithms, neural networks, Markov models, and reinforcement learning. Assignments include programming projects and written work.",
-   "text": "Prerequisites: COMP_SCI 214; GEN_ENG 150-0 or GEN_ENG 151-0 ; GEN_ENG 205-1 , GEN_ENG 206-1 , GEN_ENG 241-0 , or MATH 240-0 ; GEN_ENG 231-0 , IEMS 201-0 , IEMS 303-0 , ELEC_ENG 302-0 , STAT 210-0 , MATH 310-1 (or COMP_SCI grad standing).",
+   "text": "Prerequisites: (MS CS or PhDs CS or PhD CS+LS or PhD TSB) OR ((COMP_SCI 208 or COMP_SCI 214) and ( MATH 240-0 or GEN_ENG 205-1 or GEN_ENG 206-1 ) and (BMD_ENG 220-0 or GEN_ENG 231-0 or COMP_SCI 262-0 or IEMS 201-0 or IEMS 303-0 or ELEC_ENG 302-0 or STAT 210-0 or MATH 310-1 )).",
    "reviewed": false,
    "offered": {},
    "url": "https://catalogs.northwestern.edu/search/?P=COMP_SCI%20349-0",
@@ -5525,52 +5532,15 @@
     "COMP_SCI 208-0",
     "COMP_SCI 214-0",
     "ELEC_ENG 302-0",
-    "GEN_ENG 150-0",
-    "GEN_ENG 151-0",
     "GEN_ENG 205-1",
     "GEN_ENG 206-1",
     "GEN_ENG 231-0",
-    "GEN_ENG 241-0",
     "IEMS 201-0",
     "IEMS 303-0",
     "MATH 240-0",
     "MATH 310-1",
     "STAT 210-0"
-   ],
-   "autoPrereq": {
-    "and": [
-     {
-      "or": [
-       "COMP_SCI 208-0",
-       "COMP_SCI 214-0"
-      ]
-     },
-     {
-      "or": [
-       "GEN_ENG 150-0",
-       "GEN_ENG 151-0"
-      ]
-     },
-     {
-      "or": [
-       "GEN_ENG 205-1",
-       "GEN_ENG 206-1",
-       "GEN_ENG 241-0",
-       "MATH 240-0"
-      ]
-     },
-     {
-      "or": [
-       "GEN_ENG 231-0",
-       "IEMS 201-0",
-       "IEMS 303-0",
-       "ELEC_ENG 302-0",
-       "STAT 210-0",
-       "MATH 310-1"
-      ]
-     }
-    ]
-   }
+   ]
   },
   {
    "id": "COMP_SCI 350-0",
@@ -5748,7 +5718,9 @@
    "desc": "Introduction to parallel computing for scientists and engineers. Shared-memory parallel architectures and programming, distributed memory, message-passing data-parallel architectures, and programming.",
    "text": "Prerequisite: (CS 213 or (CE 205 & 211)) or MS CS/CE or PhDs CS/CE or permission of Instructor.",
    "reviewed": false,
-   "offered": {},
+   "offered": {
+    "Winter 2027": "TuTh 5:00-6:20 · Joseph Hummell"
+   },
    "url": "https://catalogs.northwestern.edu/search/?P=COMP_SCI%20358-0",
    "links": [
     "COMP_ENG 205-0",
@@ -5782,7 +5754,7 @@
    "text": "Prerequisites: COMP_SCI 213 and COMP_SCI 211 or consent of instructor.",
    "reviewed": false,
    "offered": {
-    "Winter 2027": "TuTh 2:00 – 3:20 · Hardavellas"
+    "Spring 2027": "TuTh 2:00 – 3:20 · Hardavellas"
    },
    "url": "https://catalogs.northwestern.edu/search/?P=COMP_SCI%20368-0",
    "links": [
@@ -6423,7 +6395,7 @@
    "recommended": [],
    "notes": [],
    "desc": "Collecting, summarizing and displaying data. An introduction to probability theory and its applications. Conditional probabilities and expected values. Random variables and distributions. Drawing conclusions and making decisions using data: confidence intervals, hypotheses testing, comparison tests, regression, and correlation.",
-   "text": "Prerequisites: GEN_ENG 150 or GEN_ENG 151, MATH 220-2 . You may not enroll in both GEN_ENG 231-0 and GEN_ENG 241-0 during initial registration. This restriction will be removed after the initial registration period if capacity allows.",
+   "text": "Prerequisites: GEN_ENG 150-0 , GEN_ENG 151-0 , or COMP_SCI 151-0; MATH 220-2 or equivalent. You may not enroll in both GEN_ENG 231-0 and GEN_ENG 241-0 during initial registration. This restriction will be removed after the initial registration period if capacity allows.",
    "reviewed": false,
    "offered": {},
    "url": "https://catalogs.northwestern.edu/search/?P=GEN_ENG%20231-0",
@@ -6431,18 +6403,7 @@
     "GEN_ENG 150-0",
     "GEN_ENG 151-0",
     "MATH 220-2"
-   ],
-   "autoPrereq": {
-    "and": [
-     {
-      "or": [
-       "GEN_ENG 150-0",
-       "GEN_ENG 151-0"
-      ]
-     },
-     "MATH 220-2"
-    ]
-   }
+   ]
   },
   {
    "id": "GEN_ENG 241-0",
@@ -6456,26 +6417,18 @@
    "recommended": [],
    "notes": [],
    "desc": "Solving linear systems of equations and LU factorization. Matrix/vector operations and algebra. Vector spaces and bases. Eigenvalues and eigenvectors, Orthogonality, solution of least squares, and QR factorization. Singular values, singular value decomposition. Applications in science and engineering.",
-   "text": "Prerequisites: GEN_ENG 150 or 151, MATH 220-2 . You may not enroll in both GEN_ENG 231-0 and GEN_ENG 241-0 during initial registration. This restriction will be removed after the initial registration period if capacity allows.",
+   "text": "Prerequisites: GEN_ENG 150-0 , GEN_ENG 151-0 , or COMP_SCI 150-0 ; MATH 220-2 or equivalent. You may not enroll in both GEN_ENG 231-0 and GEN_ENG 241-0 during initial registration. This restriction will be removed after the initial registration period if capacity allows.",
    "reviewed": false,
-   "offered": {},
+   "offered": {
+    "Winter 2027": "MTuWF 10:00-10:50 and MTuWF 12:00-12:50 · Mikhelson and Honig"
+   },
    "url": "https://catalogs.northwestern.edu/search/?P=GEN_ENG%20241-0",
    "links": [
+    "COMP_SCI 150-0",
     "GEN_ENG 150-0",
     "GEN_ENG 151-0",
     "MATH 220-2"
-   ],
-   "autoPrereq": {
-    "and": [
-     {
-      "or": [
-       "GEN_ENG 150-0",
-       "GEN_ENG 151-0"
-      ]
-     },
-     "MATH 220-2"
-    ]
-   }
+   ]
   },
   {
    "id": "GEN_ENG 251-0",
@@ -6547,13 +6500,11 @@
    "recommended": [],
    "notes": [],
    "desc": "This course offers a modern treatment of statistical learning, focusing on modeling data for prediction and insight. It blends theoretical foundations with practical programming applications to prepare students for both advanced study and real-world data analysis. May not receive credit for both IEMS 301-0 and IEMS 304-0.",
-   "text": "Prerequisites: IEMS 201-0 , IEMS 303-0 ,BMD_ENG 220-0, CHEM_ENG 312-0 , GEN_ENG 231-0 , or MATH 314-0 ; COMP_SCI 110-0 , COMP_SCI 150-0 , GEN_ENG 150-0 , GEN_ENG 151-0 , GEN_ENG 205-1 , or GEN_ENG 206-1 ; GEN_ENG 241-0 .",
+   "text": "Prerequisites: COMP_SCI 150-0 , GEN_ENG 150-0 , or GEN_ENG 151-0 ; IEMS 201-0 or GEN_ENG 231-0 ; GEN_ENG 205-1 , GEN_ENG 206-1 , MATH 240-0 or GEN_ENG 241-0 . Not open to IE majors.",
    "reviewed": false,
    "offered": {},
    "url": "https://catalogs.northwestern.edu/search/?P=IEMS%20301-0",
    "links": [
-    "CHEM_ENG 312-0",
-    "COMP_SCI 110-0",
     "COMP_SCI 150-0",
     "GEN_ENG 150-0",
     "GEN_ENG 151-0",
@@ -6562,8 +6513,7 @@
     "GEN_ENG 231-0",
     "GEN_ENG 241-0",
     "IEMS 201-0",
-    "IEMS 303-0",
-    "MATH 314-0"
+    "MATH 240-0"
    ]
   },
   {
@@ -6578,10 +6528,19 @@
    "recommended": [],
    "notes": [],
    "desc": "A second course in statistics that goes deeper into estimation theory and nonparametric statistics, and introduces Bayesian inference, experiment design and ANOVA.",
-   "text": "Prerequisite: IEMS 302-0 or equivalent.",
+   "text": "Prerequisites: COMP_SCI 150-0 , GEN_ENG 150-0 , or GEN_ENG 151-0 ; IEMS 302-0 ; GEN_ENG 205-1 , GEN_ENG 206-1 , MATH 240-0 or GEN_ENG 241-0 .",
    "reviewed": false,
    "offered": {},
-   "url": "https://catalogs.northwestern.edu/search/?P=IEMS%20303-0"
+   "url": "https://catalogs.northwestern.edu/search/?P=IEMS%20303-0",
+   "links": [
+    "COMP_SCI 150-0",
+    "GEN_ENG 150-0",
+    "GEN_ENG 151-0",
+    "GEN_ENG 205-1",
+    "GEN_ENG 206-1",
+    "GEN_ENG 241-0",
+    "MATH 240-0"
+   ]
   },
   {
    "id": "IEMS 304-0",
@@ -6595,11 +6554,16 @@
    "recommended": [],
    "notes": [],
    "desc": "Predictive modeling of data using modern regression and classification methods. Multiple linear regression; logistic regression; pitfalls and diagnostics; nonparametric and nonlinear regression and classification such as trees, nearest neighbors, neural networks, and ensemble methods.",
-   "text": "Prerequisites: IEMS 303-0 or equivalent.",
+   "text": "Prerequisites: COMP_SCI 150-0 , GEN_ENG 150-0 , or GEN_ENG 151-0 ; IEMS 302-0 ; GEN_ENG 231-0 or IEMS 303-0 ; GEN_ENG 241-0 or ES_APPM 245-0 .",
    "reviewed": false,
    "offered": {},
    "url": "https://catalogs.northwestern.edu/search/?P=IEMS%20304-0",
    "links": [
+    "COMP_SCI 150-0",
+    "GEN_ENG 150-0",
+    "GEN_ENG 151-0",
+    "GEN_ENG 231-0",
+    "GEN_ENG 241-0",
     "IEMS 303-0"
    ]
   },
@@ -6636,20 +6600,15 @@
    "recommended": [],
    "notes": [],
    "desc": "Methods for designing and analyzing industrial experiments. Blocking; randomization; multiple regression; factorial and fractional factorial experiments; response surface methodology; Taguchi's robust design; split plot experimentation. Homework, labs, and project.",
-   "text": "Prerequisite: IEMS 201-0 , IEMS 303-0 , or equivalent.",
+   "text": "Prerequisites: IEMS 201-0 , IEMS 303-0 , or GEN_ENG 231-0 .",
    "reviewed": false,
    "offered": {},
    "url": "https://catalogs.northwestern.edu/search/?P=IEMS%20307-0",
    "links": [
+    "GEN_ENG 231-0",
     "IEMS 201-0",
     "IEMS 303-0"
-   ],
-   "autoPrereq": {
-    "and": [
-     "IEMS 201-0",
-     "IEMS 303-0"
-    ]
-   }
+   ]
   },
   {
    "id": "IEMS 313-0",
@@ -6663,7 +6622,7 @@
    "recommended": [],
    "notes": [],
    "desc": "Formulation and solution of applicable optimization models, including linear, integer, nonlinear, and network problems. Efficient algorithmic methods and use of computer modeling languages and systems. Homework, exams, and project.",
-   "text": "Prerequisites: COMP_SCI 110-0 , COMP_SCI 111-0 , or COMP_SCI 150-0 ; GEN_ENG 205-1 , GEN_ENG 206-1 , GEN_ENG 150-0 or GEN_ENG 151-0 ; GEN_ENG 241-0 ; MATH 228-1 ; sophomore standing .",
+   "text": "Prerequisites: COMP_SCI 110-0 , COMP_SCI 111-0 , COMP_SCI 150-0 , GEN_ENG 150-0 , or GEN_ENG 151-0 , GEN_ENG 205-1 , GEN_ENG 206-1 , MATH 240-0 or GEN_ENG 241-0 ; MATH 228-1 .",
    "reviewed": false,
    "offered": {},
    "url": "https://catalogs.northwestern.edu/search/?P=IEMS%20313-0",
@@ -6676,7 +6635,8 @@
     "GEN_ENG 205-1",
     "GEN_ENG 206-1",
     "GEN_ENG 241-0",
-    "MATH 228-1"
+    "MATH 228-1",
+    "MATH 240-0"
    ]
   },
   {
@@ -7447,7 +7407,7 @@
    "coreq": null,
    "recommended": [],
    "notes": [],
-   "desc": "Analysis on the real line: the Riemann integral and sequences and series of functions. Additional topics as time permits. Students may not receive credit for both MATH 320-2 and MATH 321-2.",
+   "desc": "Analysis on the real line: the Riemann integral and sequences and series of functions.Additional topics as time permits. Students may not receive credit for both MATH 320-2 and MATH 321-2.",
    "text": "Prerequisite: MATH 320-1 or MATH 321-1 .",
    "reviewed": false,
    "offered": {},

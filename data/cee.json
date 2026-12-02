@@ -1,7 +1,7 @@
 {
  "id": "cee",
  "name": "Civil & Environmental Engineering",
- "generated": "2026-10-26",
+ "generated": "2026-12-02",
  "catalogYear": "2026-2027",
  "quarters": [
   "Fall 2026",
@@ -976,7 +976,7 @@
    "text": "Corequisite: CIV_ENV 301-1 Cornerstone Design Lab.",
    "reviewed": false,
    "offered": {
-    "Winter 2027": "MWF 10:00-10:50 · Garcia"
+    "Winter 2027": "MWF 9:00-9:50 · Garcia"
    },
    "url": "https://catalogs.northwestern.edu/search/?P=CIV_ENV%20201-0"
   },
@@ -1630,8 +1630,7 @@
    "text": "",
    "reviewed": false,
    "offered": {
-    "Winter 2027": "MW 12:30-1:50 · Rotta Loria",
-    "Spring 2027": "MW 12:30-1:50 · Rotta Loria"
+    "Winter 2027": "MW 12:30-1:50 · Rotta Loria"
    },
    "url": "https://catalogs.northwestern.edu/search/?P=CIV_ENV%20353-0"
   },
@@ -2809,7 +2808,7 @@
    "recommended": [],
    "notes": [],
    "desc": "Introduction to vector methods in engineering analysis. Statics of particles and rigid bodies and matrix analysis of trusses and frames. Engineering design problems.",
-   "text": "Prerequisites: Gen_Eng 150, Gen_Eng 151 or Comp_Sci 150 (Programming), Math 220-1 or equivalent.",
+   "text": "Prerequisites: GEN_ENG 150-0 , GEN_ENG 151-0 , or COMP_SCI 151-0 (Programming), MATH 220-1 or equivalent.",
    "reviewed": false,
    "offered": {
     "Winter 2027": "M-F 10:00-10:50, 11:00-11:50, 12:00-12:50, 1:00-1:50 · Huang, Alacron",
@@ -2820,19 +2819,7 @@
     "GEN_ENG 150-0",
     "GEN_ENG 151-0",
     "MATH 220-1"
-   ],
-   "autoPrereq": {
-    "and": [
-     {
-      "or": [
-       "GEN_ENG 150-0",
-       "GEN_ENG 151-0",
-       "COMP_SCI 150-0"
-      ]
-     },
-     "MATH 220-1"
-    ]
-   }
+   ]
   },
   {
    "id": "GEN_ENG 212-0",
@@ -2846,7 +2833,7 @@
    "recommended": [],
    "notes": [],
    "desc": "A calculus-based physics course which emphasizes dynamic analysis techniques relevant to solving engineering problems in the mechanical domain. This course introduces Newtonian mechanics, descriptions of relative motion in Cartesian and polar coordinate systems, energy conservation methods, mechanical power, momentum, impulse, and numerical and analytical methods for describing oscillatory systems.",
-   "text": "Prerequisites: Math 220-2 or equivalent, GEN_ENG 211, GEN_ENG 241 or equivalent (May be taken concurrently).",
+   "text": "Prerequisites: MATH 220-2 or equivalent, GEN_ENG 211, GEN_ENG 241 or equivalent (May be taken concurrently).",
    "reviewed": false,
    "offered": {},
    "url": "https://catalogs.northwestern.edu/search/?P=GEN_ENG%20212-0",
@@ -2854,13 +2841,7 @@
     "GEN_ENG 211-0",
     "GEN_ENG 241-0",
     "MATH 220-2"
-   ],
-   "autoPrereq": {
-    "and": [
-     "MATH 220-2",
-     "GEN_ENG 211-0"
-    ]
-   }
+   ]
   },
   {
    "id": "GEN_ENG 231-0",
@@ -2874,7 +2855,7 @@
    "recommended": [],
    "notes": [],
    "desc": "Collecting, summarizing and displaying data. An introduction to probability theory and its applications. Conditional probabilities and expected values. Random variables and distributions. Drawing conclusions and making decisions using data: confidence intervals, hypotheses testing, comparison tests, regression, and correlation.",
-   "text": "Prerequisites: GEN_ENG 150 or GEN_ENG 151, MATH 220-2 . You may not enroll in both GEN_ENG 231-0 and GEN_ENG 241-0 during initial registration. This restriction will be removed after the initial registration period if capacity allows.",
+   "text": "Prerequisites: GEN_ENG 150-0 , GEN_ENG 151-0 , or COMP_SCI 151-0; MATH 220-2 or equivalent. You may not enroll in both GEN_ENG 231-0 and GEN_ENG 241-0 during initial registration. This restriction will be removed after the initial registration period if capacity allows.",
    "reviewed": false,
    "offered": {},
    "url": "https://catalogs.northwestern.edu/search/?P=GEN_ENG%20231-0",
@@ -2882,18 +2863,7 @@
     "GEN_ENG 150-0",
     "GEN_ENG 151-0",
     "MATH 220-2"
-   ],
-   "autoPrereq": {
-    "and": [
-     {
-      "or": [
-       "GEN_ENG 150-0",
-       "GEN_ENG 151-0"
-      ]
-     },
-     "MATH 220-2"
-    ]
-   }
+   ]
   },
   {
    "id": "GEN_ENG 241-0",
@@ -2907,7 +2877,7 @@
    "recommended": [],
    "notes": [],
    "desc": "Solving linear systems of equations and LU factorization. Matrix/vector operations and algebra. Vector spaces and bases. Eigenvalues and eigenvectors, Orthogonality, solution of least squares, and QR factorization. Singular values, singular value decomposition. Applications in science and engineering.",
-   "text": "Prerequisites: GEN_ENG 150 or 151, MATH 220-2 . You may not enroll in both GEN_ENG 231-0 and GEN_ENG 241-0 during initial registration. This restriction will be removed after the initial registration period if capacity allows.",
+   "text": "Prerequisites: GEN_ENG 150-0 , GEN_ENG 151-0 , or COMP_SCI 150-0 ; MATH 220-2 or equivalent. You may not enroll in both GEN_ENG 231-0 and GEN_ENG 241-0 during initial registration. This restriction will be removed after the initial registration period if capacity allows.",
    "reviewed": false,
    "offered": {},
    "url": "https://catalogs.northwestern.edu/search/?P=GEN_ENG%20241-0",
@@ -2915,18 +2885,7 @@
     "GEN_ENG 150-0",
     "GEN_ENG 151-0",
     "MATH 220-2"
-   ],
-   "autoPrereq": {
-    "and": [
-     {
-      "or": [
-       "GEN_ENG 150-0",
-       "GEN_ENG 151-0"
-      ]
-     },
-     "MATH 220-2"
-    ]
-   }
+   ]
   },
   {
    "id": "GEN_ENG 251-0",

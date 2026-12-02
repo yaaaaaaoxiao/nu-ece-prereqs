@@ -1,7 +1,7 @@
 {
  "id": "mse",
  "name": "Materials Science & Engineering",
- "generated": "2026-10-26",
+ "generated": "2026-12-02",
  "catalogYear": "2026-2027",
  "quarters": [
   "Fall 2026",
@@ -597,7 +597,7 @@
    "text": "Prerequisite: MAT_SCI 315-0 or equivalent.",
    "reviewed": true,
    "offered": {
-    "Fall 2026": "MTWF 1:00-1:50 · Shull"
+    "Spring 2027": "MTWF 1:00-1:50 · Shull"
    },
    "url": "https://catalogs.northwestern.edu/search/?P=MAT_SCI%20316-1"
   },
@@ -1735,7 +1735,7 @@
    "recommended": [],
    "notes": [],
    "desc": "Collecting, summarizing and displaying data. An introduction to probability theory and its applications. Conditional probabilities and expected values. Random variables and distributions. Drawing conclusions and making decisions using data: confidence intervals, hypotheses testing, comparison tests, regression, and correlation.",
-   "text": "Prerequisites: GEN_ENG 150 or GEN_ENG 151, MATH 220-2 . You may not enroll in both GEN_ENG 231-0 and GEN_ENG 241-0 during initial registration. This restriction will be removed after the initial registration period if capacity allows.",
+   "text": "Prerequisites: GEN_ENG 150-0 , GEN_ENG 151-0 , or COMP_SCI 151-0; MATH 220-2 or equivalent. You may not enroll in both GEN_ENG 231-0 and GEN_ENG 241-0 during initial registration. This restriction will be removed after the initial registration period if capacity allows.",
    "reviewed": false,
    "offered": {},
    "url": "https://catalogs.northwestern.edu/search/?P=GEN_ENG%20231-0",
@@ -1743,18 +1743,7 @@
     "GEN_ENG 150-0",
     "GEN_ENG 151-0",
     "MATH 220-2"
-   ],
-   "autoPrereq": {
-    "and": [
-     {
-      "or": [
-       "GEN_ENG 150-0",
-       "GEN_ENG 151-0"
-      ]
-     },
-     "MATH 220-2"
-    ]
-   }
+   ]
   },
   {
    "id": "GEN_ENG 241-0",
@@ -1768,7 +1757,7 @@
    "recommended": [],
    "notes": [],
    "desc": "Solving linear systems of equations and LU factorization. Matrix/vector operations and algebra. Vector spaces and bases. Eigenvalues and eigenvectors, Orthogonality, solution of least squares, and QR factorization. Singular values, singular value decomposition. Applications in science and engineering.",
-   "text": "Prerequisites: GEN_ENG 150 or 151, MATH 220-2 . You may not enroll in both GEN_ENG 231-0 and GEN_ENG 241-0 during initial registration. This restriction will be removed after the initial registration period if capacity allows.",
+   "text": "Prerequisites: GEN_ENG 150-0 , GEN_ENG 151-0 , or COMP_SCI 150-0 ; MATH 220-2 or equivalent. You may not enroll in both GEN_ENG 231-0 and GEN_ENG 241-0 during initial registration. This restriction will be removed after the initial registration period if capacity allows.",
    "reviewed": false,
    "offered": {},
    "url": "https://catalogs.northwestern.edu/search/?P=GEN_ENG%20241-0",
@@ -1776,18 +1765,7 @@
     "GEN_ENG 150-0",
     "GEN_ENG 151-0",
     "MATH 220-2"
-   ],
-   "autoPrereq": {
-    "and": [
-     {
-      "or": [
-       "GEN_ENG 150-0",
-       "GEN_ENG 151-0"
-      ]
-     },
-     "MATH 220-2"
-    ]
-   }
+   ]
   },
   {
    "id": "GEN_ENG 251-0",
